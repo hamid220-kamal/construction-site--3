@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Portfolio | Wehouse</title>
+    <meta name="description" content="View Wehouse portfolio - India's most transparent construction company. Explore our residential, commercial, and interior projects.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/all.min.css">
+</head>
+<body>
+    <div id="app">
+        <header id="header"></header>
+        <main id="main">
+            <section style="background:url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1920&auto=format&fit=crop') center/cover; padding: 160px 0 100px; color: #fff; text-align: center; position: relative;">
+                <div style="position: absolute; inset: 0; background: rgba(0,0,0,0.65);"></div>
+                <div class="container reveal" style="position: relative;">
+                    <h1 style="font-size: 52px; font-weight: 700;">Projects Portfolio</h1>
+                    <p style="margin-top:15px; font-size: 18px; opacity: 0.9;">A showcase of our finest construction & design works</p>
+                </div>
+            </section>
+            
+            <!-- Dynamic Portfolio Section -->
+            <div id="portfolio" style="padding: 20px 0; min-height: 600px;"></div>
+            
+            <section class="section-padding" style="background: #f8f8f8; text-align: center;">
+                <div class="container reveal">
+                    <h2 style="margin-bottom: 20px;">Ready to Start Your Project?</h2>
+                    <p style="margin-bottom: 30px; color: var(--text-light);">Let's build your dream space with the same level of excellence.</p>
+                    <a href="/contact.html" class="btn btn-primary" style="padding: 16px 40px;">Get a Quote Today</a>
+                </div>
+            </section>
+        </main>
+        <footer id="footer"></footer>
+        <a href="https://wa.me/919000000000" class="whatsapp-float" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    </div>
+
+    <!-- Critical Fix: Force Scroll & Visibility -->
+    <script>
+      (function() {
+        document.addEventListener('DOMContentLoaded', function() {
+          document.body.style.overflowY = 'auto';
+          document.body.style.opacity = '1';
+          document.documentElement.style.overflowY = 'scroll';
+        });
+        window.addEventListener('load', function() {
+           document.querySelectorAll('.reveal').forEach(el => {
+              el.style.opacity = '1';
+              el.style.transform = 'translateY(0)';
+           });
+        });
+      })();
+    </script>
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>

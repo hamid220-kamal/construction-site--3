@@ -1,0 +1,87 @@
+/* Blogs Styling */
+.blogs {
+  background-color: #f9f9f9;
+}
+
+.blogs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.blog-card {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition-smooth);
+}
+
+.blog-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+
+.blog-image {
+  height: 200px;
+  background-size: cover;
+  background-position: center;
+}
+
+.blog-content {
+  padding: 20px;
+}
+
+.blog-content h4 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: var(--secondary-color);
+  line-height: 1.4;
+}
+
+.read-more {
+  color: var(--primary-color);
+  font-weight: 600;
+  font-size: 14px;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+@media (max-width: 992px) {
+  .blogs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .blogs-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Brands Slider */
+.brands {
+  padding: 40px 0;
+  background: #fff;
+  border-top: 1px solid #f0f0f0;
+}
+
+.brands-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  opacity: 0.6;
+}
+
+.brands-flex img {
+  height: 40px;
+  filter: grayscale(1);
+  transition: var(--transition-smooth);
+}
+
+.brands-flex img:hover {
+  filter: grayscale(0);
+  opacity: 1;
+}

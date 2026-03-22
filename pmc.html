@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Management Consulting | Wehouse</title>
+    <meta name="description" content="Wehouse PMC - Professional project management and supervision using our advanced e-monitoring tech for transparent construction.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/all.min.css">
+</head>
+<body>
+    <div id="app">
+        <header id="header"></header>
+        <main id="main">
+            <section style="background: url('https://images.unsplash.com/photo-1541888081622-1ce82ebdb3dc?q=80&w=1920&auto=format&fit=crop') center/cover; padding: 160px 0 100px; color: #fff; text-align: center; position: relative;">
+                <div style="position: absolute; inset: 0; background: rgba(0,0,0,0.65);"></div>
+                <div class="container reveal" style="position: relative;">
+                   <h1 style="font-size: 52px; font-weight: 700;">Project Management<br>Consulting</h1>
+                </div>
+            </section>
+            
+            <section class="section-padding" style="background: #fff;">
+                <div class="container" style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;">
+                    <div class="reveal">
+                        <h2 style="font-size: 34px; color: var(--secondary-color); margin-bottom: 25px;">Get our Team of Experts - To deliver your <span style="color: var(--primary-color);">‘Project’</span></h2>
+                        <p style="color: var(--text-light); line-height: 1.9; margin-bottom: 20px;">Have your own contractors but need professional supervision? Our comprehensive Project Management Consulting (PMC) ensures your project adheres to strict timelines, budgets, and quality standards.</p>
+                        <p style="color: var(--text-light); line-height: 1.9; margin-bottom: 25px;">Our engineers perform routine audits, materials verifications, and cross-check contractor claims directly via our E-Monitoring tech suite, leaving you absolutely stress-free.</p>
+                        <ul style="list-style: none; margin-bottom: 30px;">
+                            <li style="display: flex; gap: 12px; margin-bottom: 12px; align-items: center;"><i class="fas fa-check-circle" style="color: var(--primary-color); font-size: 18px; flex-shrink: 0;"></i><span style="color: var(--text-light);">Quality Control Audits & Site Reports</span></li>
+                            <li style="display: flex; gap: 12px; margin-bottom: 12px; align-items: center;"><i class="fas fa-check-circle" style="color: var(--primary-color); font-size: 18px; flex-shrink: 0;"></i><span style="color: var(--text-light);">Bill & Material Verifications</span></li>
+                            <li style="display: flex; gap: 12px; margin-bottom: 12px; align-items: center;"><i class="fas fa-check-circle" style="color: var(--primary-color); font-size: 18px; flex-shrink: 0;"></i><span style="color: var(--text-light);">Professional Timeline Management</span></li>
+                            <li style="display: flex; gap: 12px; align-items: center;"><i class="fas fa-check-circle" style="color: var(--primary-color); font-size: 18px; flex-shrink: 0;"></i><span style="color: var(--text-light);">Tech-enabled Remote Supervision</span></li>
+                        </ul>
+                        <a href="/contact.html" class="btn btn-primary">Hire a Consultant</a>
+                    </div>
+                    <div class="reveal">
+                        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=800&auto=format&fit=crop" loading="lazy" alt="PMC Excellence" style="border-radius:10px; box-shadow:0 20px 50px rgba(0,0,0,0.15);">
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer id="footer"></footer>
+        <a href="https://wa.me/919000000000" class="whatsapp-float" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    </div>
+
+    <!-- Critical Fix: Force Scroll & Visibility -->
+    <script>
+      (function() {
+        document.addEventListener('DOMContentLoaded', function() {
+          document.body.style.overflowY = 'auto';
+          document.body.style.opacity = '1';
+          document.documentElement.style.overflowY = 'scroll';
+        });
+        window.addEventListener('load', function() {
+           document.querySelectorAll('.reveal').forEach(el => {
+              el.style.opacity = '1';
+              el.style.transform = 'translateY(0)';
+           });
+        });
+      })();
+    </script>
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>

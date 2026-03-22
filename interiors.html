@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interiors & Smart Home Solutions | Wehouse</title>
+    <meta name="description" content="Wehouse Interior Design - Customized interior services with IoT-based smart home integration. Beautiful, smart and functional home interiors.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/all.min.css">
+</head>
+<body>
+    <div id="app">
+        <header id="header"></header>
+        <main id="main">
+            <section style="background: url('https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?q=80&w=1920&auto=format&fit=crop') center/cover; padding: 160px 0 100px; color: #fff; text-align: center; position: relative;">
+                <div style="position: absolute; inset: 0; background: rgba(0,0,0,0.6);"></div>
+                <div class="container reveal" style="position: relative;">
+                   <h1 style="font-size: 52px; font-weight: 700;">Interiors &<br>Smart Home IoT</h1>
+                </div>
+            </section>
+            
+            <section class="section-padding" style="background: #fff;">
+                <div class="container" style="display: grid; grid-template-columns: 1fr 1.2fr; gap: 60px; align-items: center;">
+                    <div class="reveal">
+                        <h2 style="font-size: 34px; color: var(--secondary-color); margin-bottom: 25px;">Experience the <span style="color: var(--primary-color);">Ultimate Comfort</span></h2>
+                        <p style="color: var(--text-light); line-height: 1.9; margin-bottom: 20px;">At Wehouse, we don't just build walls; we create beautiful, living spaces with intelligent automation. Our interior design services combined with IoT-based home automation bring you the futuristic home today.</p>
+                        <p style="color: var(--text-light); line-height: 1.9; margin-bottom: 25px;">From modular kitchens and stylish wardrobes to smart lighting and voice-controlled appliances, we manage the entire interior design and automation process seamlessly.</p>
+                        <ul style="list-style: none; margin-bottom: 30px;">
+                            <li style="display: flex; gap: 12px; margin-bottom: 12px; align-items: center;"><i class="fas fa-check-circle" style="color: var(--primary-color); font-size: 18px; flex-shrink: 0;"></i><span style="color: var(--text-light);">Custom Modular Kitchens & Wardrobes</span></li>
+                            <li style="display: flex; gap: 12px; margin-bottom: 12px; align-items: center;"><i class="fas fa-check-circle" style="color: var(--primary-color); font-size: 18px; flex-shrink: 0;"></i><span style="color: var(--text-light);">Designer False Ceilings & Lighting</span></li>
+                            <li style="display: flex; gap: 12px; margin-bottom: 12px; align-items: center;"><i class="fas fa-check-circle" style="color: var(--primary-color); font-size: 18px; flex-shrink: 0;"></i><span style="color: var(--text-light);">Smart Curtains, Locks & Appliances</span></li>
+                            <li style="display: flex; gap: 12px; align-items: center;"><i class="fas fa-check-circle" style="color: var(--primary-color); font-size: 18px; flex-shrink: 0;"></i><span style="color: var(--text-light);">Full In-house Execution with 10yr Warranty</span></li>
+                        </ul>
+                        <a href="/contact.html" class="btn btn-primary">Get Design Estimate</a>
+                    </div>
+                    <div class="reveal">
+                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=800&auto=format&fit=crop" loading="lazy" alt="Interiors Excellence" style="border-radius:10px; box-shadow:0 20px 50px rgba(0,0,0,0.15);">
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer id="footer"></footer>
+        <a href="https://wa.me/919000000000" class="whatsapp-float" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    </div>
+
+    <!-- Critical Fix: Force Scroll & Visibility -->
+    <script>
+      (function() {
+        document.addEventListener('DOMContentLoaded', function() {
+          document.body.style.overflowY = 'auto';
+          document.body.style.opacity = '1';
+          document.documentElement.style.overflowY = 'scroll';
+        });
+        window.addEventListener('load', function() {
+           document.querySelectorAll('.reveal').forEach(el => {
+              el.style.opacity = '1';
+              el.style.transform = 'translateY(0)';
+           });
+        });
+      })();
+    </script>
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>

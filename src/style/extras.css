@@ -1,0 +1,49 @@
+/* E-Monitoring Styling */
+.e-monitoring {
+  background: var(--dark-bg);
+  color: #fff;
+}
+
+.monitoring-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.monitoring-image img {
+  border-radius: 12px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+.monitoring-text h2 {
+  font-size: 36px;
+  color: var(--primary-color);
+  margin-bottom: 20px;
+}
+
+.monitoring-text p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+  color: #ccc;
+}
+
+.monitoring-list li {
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 15px;
+}
+
+.monitoring-list i {
+  color: var(--primary-color);
+}
+
+@media (max-width: 992px) {
+  .monitoring-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}

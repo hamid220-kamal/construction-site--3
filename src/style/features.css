@@ -1,0 +1,102 @@
+/* Features & Process Styling */
+.features {
+  background-color: #fdfdfd;
+}
+
+.process {
+  background-color: #fff;
+}
+
+/* Why Wehouse Cards */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.feature-item {
+  display: flex;
+  gap: 20px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition-smooth);
+}
+
+.feature-item:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateX(10px);
+}
+
+.feature-icon {
+  font-size: 30px;
+  color: var(--primary-color);
+  flex-shrink: 0;
+}
+
+.feature-text h4 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: var(--secondary-color);
+}
+
+.feature-text p {
+  font-size: 14px;
+  color: var(--text-light);
+}
+
+/* how It Works Steps */
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  position: relative;
+}
+
+.process-item {
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.process-step {
+  width: 60px;
+  height: 60px;
+  background-color: var(--primary-color);
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0 auto 20px;
+  box-shadow: 0 0 0 10px #fff9f0;
+}
+
+.process-item h4 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.process-item p {
+  font-size: 13px;
+  color: var(--text-light);
+}
+
+@media (max-width: 992px) {
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+  .process-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .process-grid {
+    grid-template-columns: 1fr;
+  }
+}

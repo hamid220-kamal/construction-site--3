@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Architecture & Structural Design | Wehouse</title>
+    <meta name="description" content="Wehouse Architecture Design - Tailored fit designs by top-tier in-house architects. Standard, premium and royal architectural packages.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/all.min.css">
+</head>
+<body>
+    <div id="app">
+        <header id="header"></header>
+        <main id="main">
+            <section style="background: url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1920&auto=format&fit=crop') center/cover; padding: 160px 0 100px; color: #fff; text-align: center; position: relative;">
+                <div style="position: absolute; inset: 0; background: rgba(0,0,0,0.6);"></div>
+                <div class="container reveal" style="position: relative;">
+                   <h1 style="font-size: 52px; font-weight: 700;">Architecture &<br>Structural Design</h1>
+                </div>
+            </section>
+            
+            <section class="section-padding" style="background: #fff;">
+                <div class="container" style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;">
+                    <div class="reveal">
+                        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=800&auto=format&fit=crop" loading="lazy" alt="Architecture Excellence" style="border-radius:10px; box-shadow:0 20px 50px rgba(0,0,0,0.15);">
+                    </div>
+                    <div class="reveal">
+                        <h2 style="font-size: 34px; color: var(--secondary-color); margin-bottom: 25px;">Get Tailored Fit Designs - By our top-tier <span style="color: var(--primary-color);">In-house Architects</span></h2>
+                        <p style="color: var(--text-light); line-height: 1.9; margin-bottom: 20px;">Architecture is not just about aesthetics; it's about making perfect use of every square inch. At Wehouse, we ensure your home is designed to your lifestyle, climate, and site context.</p>
+                        <p style="color: var(--text-light); line-height: 1.9; margin-bottom: 25px;">Our structural engineers work hand-in-hand with the design team to ensure your structure is cost-effective yet resilient for a lifetime.</p>
+                        <ul style="list-style: none; margin-bottom: 30px;">
+                            <li style="display: flex; gap: 12px; margin-bottom: 12px; align-items: center;"><i class="fas fa-check-circle" style="color: var(--primary-color); font-size: 18px; flex-shrink: 0;"></i><span style="color: var(--text-light);">2D Floor Plans & Elevation Sketches</span></li>
+                            <li style="display: flex; gap: 12px; margin-bottom: 12px; align-items: center;"><i class="fas fa-check-circle" style="color: var(--primary-color); font-size: 18px; flex-shrink: 0;"></i><span style="color: var(--text-light);">3D Modeling & Realistic Visualization</span></li>
+                            <li style="display: flex; gap: 12px; margin-bottom: 12px; align-items: center;"><i class="fas fa-check-circle" style="color: var(--primary-color); font-size: 18px; flex-shrink: 0;"></i><span style="color: var(--text-light);">Soil Testing & Structural Layouts</span></li>
+                            <li style="display: flex; gap: 12px; align-items: center;"><i class="fas fa-check-circle" style="color: var(--primary-color); font-size: 18px; flex-shrink: 0;"></i><span style="color: var(--text-light);">Sanction Drawings & Approval Assistance</span></li>
+                        </ul>
+                        <a href="/contact.html" class="btn btn-primary">Book Consultation</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer id="footer"></footer>
+        <a href="https://wa.me/919000000000" class="whatsapp-float" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    </div>
+
+    <!-- Critical Fix: Force Scroll & Visibility -->
+    <script>
+      (function() {
+        document.addEventListener('DOMContentLoaded', function() {
+          document.body.style.overflowY = 'auto';
+          document.body.style.opacity = '1';
+          document.documentElement.style.overflowY = 'scroll';
+        });
+        window.addEventListener('load', function() {
+           document.querySelectorAll('.reveal').forEach(el => {
+              el.style.opacity = '1';
+              el.style.transform = 'translateY(0)';
+           });
+        });
+      })();
+    </script>
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
